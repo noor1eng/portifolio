@@ -1,5 +1,4 @@
 "use client";
-import { useLanguage } from "@/app/context/ToogleLang";
 import { useTranslation } from "react-i18next";
 import { MdArrowOutward } from "react-icons/md";
 import { PiGitFork } from "react-icons/pi";
@@ -46,18 +45,20 @@ const projects = [
   {
     id: 3,
     num: "03",
-    titleKey: "projects.taskmanager.title",
-    descKey: "projects.taskmanager.desc",
-    category: "React",
-    gradient: "linear-gradient(135deg,#0d0d1a 0%,#1a1040 50%,#0a0a14 100%)",
-    cover: "/Screenshot 2026-06-27 151922.png",
+    titleKey: "projects.food.title",
+    descKey: "projects.food.desc",
+    category: "Full Stack",
+    gradient: "linear-gradient(135deg,#fff1df 0%,#ffe0b2 50%,#fff8ef 100%)",
+    cover: "/ChatGPT Image Jul 25, 2026, 05_03_47 PM (1).png",
     tech: [
-      { label: "React", style: "pill-cyan" },
-      { label: "Material UI", style: "pill-purple" },
+      { label: "Next.js", style: "pill-purple" },
+      { label: "React.js", style: "pill-cyan" },
       { label: "Tailwind", style: "pill-green" },
+      { label: "Express.js", style: "pill-amber" },
+      { label: "MongoDB", style: "pill-pink" },
     ],
-    github: "https://github.com/noor1eng/todo-list",
-    live: "https://noor1eng.github.io/todo-list/",
+    github: "https://github.com/noor1eng/food-app",
+    live: "https://noor-recipe.netlify.app/",
   },
 ];
 
@@ -131,7 +132,6 @@ function TechPill({ label, style }) {
 
 function ProjectCard({ project }) {
   const { t } = useTranslation();
-  const { lang } = useLanguage();
 
   return (
     <motion.div
@@ -160,7 +160,7 @@ function ProjectCard({ project }) {
           sizes="(max-width:768px) 100vw, (max-width:1280px) 50vw, 33vw"
           className="object-cover object-top transition-transform duration-700 group-hover:scale-108"
           style={{ transition: "transform 0.7s cubic-bezier(0.22,1,0.36,1)" }}
-          priority={project.id <= 2}
+          loading="lazy"
         />
         {/* Overlay */}
         <div className="absolute inset-0 bg-gradient-to-t from-gray-900/60 via-transparent to-transparent" />

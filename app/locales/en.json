@@ -52,8 +52,9 @@
   "projects.portfolio.title": "Developer Portfolio",
   "projects.portfolio.desc": "Personal portfolio built with Next.js and TailwindCSS — featuring smooth animations, dark theme, interactive skills network, and a fully responsive layout.",
 
-  "projects.taskmanager.title": "Task Manager",
-  "projects.taskmanager.desc": "A sleek task management app with drag & drop reordering, priority levels, local storage persistence, and dark mode. Built with a focus on clean UX and smooth interactions.",
+  
+"projects.food.title": "Food Recipe",
+"projects.food.desc": "A full-stack recipe platform where users can explore, save, create, edit, and manage their own recipes.",
 
   "projects.liveDemo": "Live Demo",
   "projects.sourceCode": "Source Code",

@@ -62,7 +62,6 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{
                   duration: 0.5,
-                  delay: 0.4,
                 }}
                 className="text-base text-slate-300 max-w-[350px] text-[19px] leading-[1.7]"
               >
@@ -76,7 +75,6 @@ export default function Hero() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{
-                    delay: 0.7 + idx * 0.15,
                     duration: 0.4,
                   }}
                   key={tech}
@@ -104,7 +102,6 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
-                delay: 0.8,
                 duration: 0.7,
               }}
               className="flex items-center flex-wrap justify-center sm:justify-start gap-4 sm:gap-4 pt-2 "
@@ -149,18 +146,17 @@ export default function Hero() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{
-                    delay: 0.8,
-                    duration: 0.7,
+                    duration: 0.3,
                   }}
                   className="relative overflow-hidden h-[560px] w-full group-hover/card:scale-105 transition-transform duration-700"
                 >
                   <Image
-                    src="/avatar-transparent.png"
-                    alt="Portrait"
+                    src="/avatar-transparent (1).png"
+                    alt="Mohamad Noor, Frontend Developer"
                     width={520}
                     height={640}
                     className="h-[560px] w-full object-cover"
-                    priority
+                    loading="lazy"
                   />
 
                   {/* Animated overlay gradient */}

@@ -267,7 +267,6 @@ function ToolGroup({ title, items }) {
 
 export default function Skills() {
   const { t } = useTranslation();
-  const { lang } = useLanguage();
   const [activeTab, setActiveTab] = useState("frontend");
 
   const allSkills = [...core, ...frameworks];

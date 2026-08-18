@@ -3,7 +3,6 @@ import { IoLogoGithub } from "react-icons/io";
 import { FaLinkedin } from "react-icons/fa";
 import { MdMailOutline } from "react-icons/md";
 import { useTranslation } from "react-i18next";
-import { FaRegHeart } from "react-icons/fa";
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function FooterViolet() {
@@ -31,7 +30,6 @@ export default function FooterViolet() {
     {
       label: "+963 91 790 432",
       icon: <FaWhatsapp className="text-lg" />,
-      // href: "https://www.linkedin.com/in/mohammad-noor-b36420399/",
     },
   ];
 
@@ -60,15 +58,6 @@ export default function FooterViolet() {
             <p className="mb-5 max-w-[260px] text-sm leading-[2] text-slate-400">
               {t("footer.description")}
             </p>
-            {/* <Image
-              src="/ChatGPT Image Jun 25, 2026, 04_25_35 PM.png"
-              alt="Portrait"
-              width={520}
-              height={640}
-              className="h-[560px] w-full object-cover"
-            /> */}
-
-            {/* availability badge */}
           </div>
 
           {/* ── Navigate ── */}

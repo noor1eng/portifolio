@@ -13,7 +13,6 @@ import { IoIosGitBranch, IoLogoGithub } from "react-icons/io";
 import { MdTranslate } from "react-icons/md";
 import { BiLogoVisualStudio } from "react-icons/bi";
 import { SiZod, SiShadcnui, SiReacthookform, SiRedux } from "react-icons/si";
-import { useLanguage } from "@/app/context/ToogleLang";
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 

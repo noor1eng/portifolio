@@ -1,7 +1,6 @@
 'use client";';
 import Image from "next/image";
 import Link from "next/link";
-import TextType from "./bits/TextType";
 import { FaReact } from "react-icons/fa";
 import { RiNextjsLine } from "react-icons/ri";
 import { FaRegFolderClosed } from "react-icons/fa6";
@@ -10,6 +9,7 @@ import { CiMail } from "react-icons/ci";
 import { useTranslation } from "react-i18next";
 import { motion } from "motion/react";
 import { useLanguage } from "@/app/context/ToogleLang";
+import TextType from "./bits/TextType";
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -35,7 +35,7 @@ export default function Hero() {
               <motion.p
                 initial={{ opacity: 0, y: 40 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
+                transition={{ duration: 0.3 }}
                 className="text-sm uppercase tracking-[0.4em] text-violet-500 "
               >
                 {t("hero.greeting")}
@@ -43,7 +43,7 @@ export default function Hero() {
               <motion.h1
                 initial={{ opacity: 0, y: 40 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
+                transition={{ duration: 0.3 }}
                 className={`lg:text-[55px] text-[50px] md:block flex ${lang == "ar" ? "flex-col-reverse" : "flex-col"} font-semibold leading-tight tracking-[-0.03em]`}
               >
                 <span>{t("hero.role")}</span>
@@ -51,17 +51,17 @@ export default function Hero() {
                   <TextType
                     text={t("hero.dev")}
                     typingSpeed={95}
-                    pauseDuration={3800}
+                    pauseDuration={2800}
                     showCursor={false}
                     deletingSpeed={50}
                   />
-                </span>
+                </span>{" "}
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0, y: 40 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{
-                  duration: 0.5,
+                  duration: 0.3,
                 }}
                 className="text-base text-slate-300 max-w-[350px] text-[19px] leading-[1.7]"
               >
@@ -145,18 +145,15 @@ export default function Hero() {
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{
-                    duration: 0.3,
-                  }}
                   className="relative overflow-hidden h-[560px] w-full group-hover/card:scale-105 transition-transform duration-700"
                 >
                   <Image
-                    src="/avatar-transparent (1).png"
+                    src="/avatar-transparent (1) (1).png"
                     alt="Mohamad Noor, Frontend Developer"
                     width={520}
                     height={640}
                     className="h-[560px] w-full object-cover"
-                    loading="lazy"
+                    priority
                   />
 
                   {/* Animated overlay gradient */}

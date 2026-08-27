@@ -209,7 +209,6 @@ const codeLines = [
 
 export default function About() {
   const { t } = useTranslation();
-  const { lang } = useLanguage();
 
   const snapshots = [
     {
@@ -235,11 +234,7 @@ export default function About() {
   ];
 
   return (
-    <section
-      className="relative py-24 text-white"
-      id="about"
-      // style={{ direction: lang === "en" ? "ltr" : "rtl" }}
-    >
+    <section className="relative py-24 text-white" id="about">
       {/* Background orbs */}
       <div className="pointer-events-none absolute inset-0" />
       <div className="absolute right-[20%] top-1/4 h-[400px] w-[400px] rounded-full bg-fuchsia-500/8 blur-3xl" />

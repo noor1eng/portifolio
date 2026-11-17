@@ -3,7 +3,6 @@ import { IoLogoGithub } from "react-icons/io";
 import { FaLinkedin } from "react-icons/fa";
 import { MdMailOutline } from "react-icons/md";
 import { useTranslation } from "react-i18next";
-import { FaWhatsapp } from "react-icons/fa";
 
 export default function FooterViolet() {
   const { t } = useTranslation();
@@ -26,10 +25,6 @@ export default function FooterViolet() {
       label: "LinkedIn",
       icon: <FaLinkedin className="text-lg" />,
       href: "https://www.linkedin.com/in/mohammad-noor-b36420399/",
-    },
-    {
-      label: "+963 91 790 432",
-      icon: <FaWhatsapp className="text-lg" />,
     },
   ];
 

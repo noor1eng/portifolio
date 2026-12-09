@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { MdLanguage } from "react-icons/md";
@@ -8,6 +9,7 @@ import i18n from "./il8n";
 import { useLanguage } from "./context/ToogleLang";
 
 export default function Navbar() {
+  const pathname = usePathname();
   const { t } = useTranslation();
 
   const navItems = [
@@ -40,6 +42,13 @@ export default function Navbar() {
       window.removeEventListener("resize", handleResize);
     };
   }, []);
+
+  const hideNavbar =
+    pathname === "/links" ||
+    pathname?.startsWith("/links/") ||
+    pathname === "/prompts" ||
+    pathname?.startsWith("/prompts/");
+  if (hideNavbar) return null;
 
   return (
     <nav
